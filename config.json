@@ -27,6 +27,9 @@
   },
   "exclude_titles": ["CV", "Hillebrandt_CV"],
   "slug_overrides": {
+    "pasta-aldente": {"title": "PASTA AL DENTE? Process for Automating Scientific and Technological Advancement: An Almost Developed End-to-End Solution"},
+    "Chinas-Shadow-War": {"title": "China’s Shadow war vs the West"},
+    "why-micracles-are-very-unlikely": {"docId": "1ufJAMEKbRyimT8bGp90zYyx4IRKsiaYRMu2BwkwCXgg", "title": "Why miracles are very unlikely", "date": "2023-01-31", "inkhaven": false},
     "writing": {"docId": "10ZrXdQ1orgJdYa1p6toGp1VHUUYfnspINMI9xcC0kVw"},
     "argon": {"docId": "1961yyxUDpjH5RjZqvIeDaH3VOVk4AG6pXCv6wEMkcFY", "title": "What Twitter says about Gemini 4 Argon", "date": "2026-10-18", "inkhaven": false}
   },
